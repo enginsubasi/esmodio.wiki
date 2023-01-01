@@ -1,3 +1,9 @@
+# Device Summary
+The device has;
+* 8 Channel Digital Output (0x01, 0x02, 0x05, 0x15)
+* 8 Channel Digital Input ()
+* 4 Channel Analog Input (0x03)
+
 # Function Codes
 * ## Read Coils (0x01)
 Lorem
